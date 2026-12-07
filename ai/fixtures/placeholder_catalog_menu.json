@@ -1,0 +1,40 @@
+{
+  "_note": "PLACEHOLDER DATA. These catalog items, suppliers and dishes are invented for the test fixtures. Replace them with Girino's real Supplier Catalog and Menu on day 1 and re-check every expected output that references an id.",
+  "placeholder": true,
+  "suppliers": [
+    { "id": "SUP-PH-FISH", "name": "ספק דגים (PLACEHOLDER)" },
+    { "id": "SUP-PH-DRY", "name": "ספק יבשים (PLACEHOLDER)" },
+    { "id": "SUP-PH-PRODUCE", "name": "ספק ירקות (PLACEHOLDER)" },
+    { "id": "SUP-PH-MEAT", "name": "ספק בשר (PLACEHOLDER)" }
+  ],
+  "catalog": [
+    { "id": "CAT-PH-01", "name": "סלמון", "aliases": ["סלמון", "סלמן", "salmon", "salomon", "sake"], "unit": "kg", "usual_order_qty": 20, "supplier_id": "SUP-PH-FISH", "placeholder": true },
+    { "id": "CAT-PH-02", "name": "טונה אדומה", "aliases": ["טונה", "טונא", "tuna", "maguro", "מגורו"], "unit": "kg", "usual_order_qty": 8, "supplier_id": "SUP-PH-FISH", "placeholder": true },
+    { "id": "CAT-PH-03", "name": "אורז סושי", "aliases": ["אורז", "אורז סושי", "rice", "sushi rice", "shari"], "unit": "kg", "usual_order_qty": 50, "supplier_id": "SUP-PH-DRY", "placeholder": true },
+    { "id": "CAT-PH-04", "name": "נורי", "aliases": ["נורי", "אצות", "אצה", "nori"], "unit": "חבילה", "usual_order_qty": 10, "supplier_id": "SUP-PH-DRY", "placeholder": true },
+    { "id": "CAT-PH-05", "name": "אבוקדו", "aliases": ["אבוקדו", "אבוקאדו", "avocado"], "unit": "יחידה", "usual_order_qty": 60, "supplier_id": "SUP-PH-PRODUCE", "placeholder": true },
+    { "id": "CAT-PH-06", "name": "מלפפון", "aliases": ["מלפפון", "מלפפונים", "cucumber"], "unit": "kg", "usual_order_qty": 10, "supplier_id": "SUP-PH-PRODUCE", "placeholder": true },
+    { "id": "CAT-PH-07", "name": "גבינת שמנת", "aliases": ["גבינת שמנת", "פילדלפיה", "cream cheese", "philadelphia"], "unit": "kg", "usual_order_qty": 6, "supplier_id": "SUP-PH-DRY", "placeholder": true },
+    { "id": "CAT-PH-08", "name": "רוטב סויה", "aliases": ["סויה", "רוטב סויה", "soy", "soy sauce"], "unit": "ליטר", "usual_order_qty": 20, "supplier_id": "SUP-PH-DRY", "placeholder": true },
+    { "id": "CAT-PH-09", "name": "שרימפס", "aliases": ["שרימפס", "שרימפ", "shrimp", "ebi"], "unit": "kg", "usual_order_qty": 5, "supplier_id": "SUP-PH-FISH", "placeholder": true },
+    { "id": "CAT-PH-10", "name": "אדממה קפוא", "aliases": ["אדממה", "edamame"], "unit": "kg", "usual_order_qty": 5, "supplier_id": "SUP-PH-DRY", "placeholder": true },
+    { "id": "CAT-PH-11", "name": "ג'ינג'ר כבוש", "aliases": ["ג'ינג'ר", "גינגר", "ginger", "gari"], "unit": "kg", "usual_order_qty": 4, "supplier_id": "SUP-PH-DRY", "placeholder": true },
+    { "id": "CAT-PH-12", "name": "וסאבי", "aliases": ["וסאבי", "וואסבי", "wasabi"], "unit": "kg", "usual_order_qty": 2, "supplier_id": "SUP-PH-DRY", "placeholder": true },
+    { "id": "CAT-PH-13", "name": "מיונז יפני", "aliases": ["מיונז", "מיונז יפני", "kewpie", "קיופי", "mayo"], "unit": "בקבוק", "usual_order_qty": 12, "supplier_id": "SUP-PH-DRY", "placeholder": true },
+    { "id": "CAT-PH-14", "name": "פרגית", "aliases": ["פרגית", "עוף", "chicken"], "unit": "kg", "usual_order_qty": 15, "supplier_id": "SUP-PH-MEAT", "placeholder": true }
+  ],
+  "menu": [
+    { "id": "DISH-PH-01", "name": "Salmon Nigiri", "name_he": "ניגירי סלמון", "pos_name": "NIGIRI SALMON", "aliases": ["ניגירי סלמון", "ניגירי", "salmon nigiri"], "placeholder": true },
+    { "id": "DISH-PH-02", "name": "Salmon Sashimi", "name_he": "סשימי סלמון", "pos_name": "SASHIMI SALMON", "aliases": ["סשימי", "סשימי סלמון", "sashimi"], "placeholder": true },
+    { "id": "DISH-PH-03", "name": "Spicy Tuna Roll", "name_he": "ספייסי טונה רול", "pos_name": "SPICY TUNA", "aliases": ["ספייסי טונה", "ספייסי טונא", "spicy tuna", "הספייסי"], "placeholder": true },
+    { "id": "DISH-PH-04", "name": "Dragon Roll", "name_he": "דרגון רול", "pos_name": "DRAGON ROLL", "aliases": ["דרגון", "dragon", "dragon roll"], "placeholder": true },
+    { "id": "DISH-PH-05", "name": "Philadelphia Roll", "name_he": "פילדלפיה רול", "pos_name": "PHILLY ROLL", "aliases": ["פילדלפיה רול", "פילי", "philly", "philadelphia roll"], "placeholder": true },
+    { "id": "DISH-PH-06", "name": "Shrimp Tempura Roll", "name_he": "רול שרימפס טמפורה", "pos_name": "EBI TEMPURA ROLL", "aliases": ["טמפורה רול", "הרול עם הטמפורה", "ebi tempura", "shrimp tempura"], "placeholder": true },
+    { "id": "DISH-PH-07", "name": "Edamame", "name_he": "אדממה", "pos_name": "EDAMAME", "aliases": ["אדממה", "edamame"], "placeholder": true },
+    { "id": "DISH-PH-08", "name": "Miso Soup", "name_he": "מרק מיסו", "pos_name": "MISO SOUP", "aliases": ["מיסו", "מרק מיסו", "המרק מיסו", "miso"], "placeholder": true },
+    { "id": "DISH-PH-09", "name": "Gyoza", "name_he": "גיוזה", "pos_name": "GYOZA", "aliases": ["גיוזה", "גיוזות", "gyoza"], "placeholder": true },
+    { "id": "DISH-PH-10", "name": "Chicken Teriyaki", "name_he": "עוף טריאקי", "pos_name": "CHICKEN TERIYAKI", "aliases": ["טריאקי", "עוף טריאקי", "teriyaki", "teriaki"], "placeholder": true },
+    { "id": "DISH-PH-11", "name": "Rainbow Roll", "name_he": "ריינבו רול", "pos_name": "RAINBOW ROLL", "aliases": ["ריינבו", "rainbow", "rainbow roll"], "placeholder": true },
+    { "id": "DISH-PH-12", "name": "Vegan Roll", "name_he": "רול טבעוני", "pos_name": "VEGAN ROLL", "aliases": ["רול טבעוני", "רול צמחוני", "veggie roll", "vegan roll"], "placeholder": true }
+  ]
+}

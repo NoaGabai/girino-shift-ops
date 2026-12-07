@@ -1,0 +1,83 @@
+{
+  "id": "F08",
+  "description": "Ambiguity: פילדלפיה as cheese (manager clarifies), dish described not named, a vague complaint with no dish (low confidence), half a crate.",
+  "placeholder_data": true,
+  "input": {
+    "shift_id": "PH-SHIFT-08",
+    "date": "2026-12-11",
+    "shift": "dinner",
+    "manager": "מנהל/ת משמרת (PLACEHOLDER)",
+    "summary_text": "ערב. הפילדלפיה נגמרה (הגבינה, לא הרול). שולחן 5 החזירו את הרול עם הטמפורה כי היה רך. מישהו אמר שהדג היה עם טעם מוזר, לא בטוחה איזה מנה. צריך עוד מלפפונים, נשאר חצי ארגז."
+  },
+  "expected": {
+    "shift_id": "PH-SHIFT-08",
+    "date": "2026-12-11",
+    "shift": "dinner",
+    "shift_status": "Needs review",
+    "shift_context_he": "",
+    "items": [
+      {
+        "type": "stock_alert",
+        "catalog_item_id": "CAT-PH-07",
+        "dish_id": null,
+        "mentioned_name": "פילדלפיה",
+        "quantity": null,
+        "unit": null,
+        "quantity_meaning": null,
+        "stock_level": "out",
+        "original_quote": "הפילדלפיה נגמרה (הגבינה, לא הרול)",
+        "summary_he": "גבינת שמנת: נגמרה",
+        "confidence": 0.9,
+        "needs_review": false,
+        "review_reasons": []
+      },
+      {
+        "type": "returned_dish",
+        "catalog_item_id": null,
+        "dish_id": "DISH-PH-06",
+        "mentioned_name": "הרול עם הטמפורה",
+        "quantity": null,
+        "unit": null,
+        "quantity_meaning": null,
+        "stock_level": null,
+        "original_quote": "שולחן 5 החזירו את הרול עם הטמפורה כי היה רך",
+        "summary_he": "רול שרימפס טמפורה הוחזר (שולחן 5): היה רך",
+        "confidence": 0.8,
+        "needs_review": false,
+        "review_reasons": []
+      },
+      {
+        "type": "other",
+        "catalog_item_id": null,
+        "dish_id": null,
+        "mentioned_name": null,
+        "quantity": null,
+        "unit": null,
+        "quantity_meaning": null,
+        "stock_level": null,
+        "original_quote": "מישהו אמר שהדג היה עם טעם מוזר, לא בטוחה איזה מנה",
+        "summary_he": "תלונה על טעם מוזר בדג, המנה לא ידועה",
+        "confidence": 0.5,
+        "needs_review": true,
+        "review_reasons": [
+          "low_confidence"
+        ]
+      },
+      {
+        "type": "stock_alert",
+        "catalog_item_id": "CAT-PH-06",
+        "dish_id": null,
+        "mentioned_name": "מלפפונים",
+        "quantity": 0.5,
+        "unit": "ארגז",
+        "quantity_meaning": "remaining",
+        "stock_level": "low",
+        "original_quote": "צריך עוד מלפפונים, נשאר חצי ארגז",
+        "summary_he": "מלפפון: נשאר חצי ארגז, צריך להזמין",
+        "confidence": 0.9,
+        "needs_review": false,
+        "review_reasons": []
+      }
+    ]
+  }
+}

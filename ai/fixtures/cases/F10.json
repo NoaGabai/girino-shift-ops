@@ -1,0 +1,111 @@
+{
+  "id": "F10",
+  "description": "Requested quantities under the 3x threshold (no anomaly), Hebrew number words, English typo 'teriaki', two facts about one dish.",
+  "placeholder_data": true,
+  "input": {
+    "shift_id": "PH-SHIFT-10",
+    "date": "2026-12-12",
+    "shift": "lunch",
+    "manager": "מנהל/ת משמרת (PLACEHOLDER)",
+    "summary_text": "סגירת משמרת צהריים. צריך להזמין 50 קילו אורז ו80 אבוקדו לסופ\"ש. העוף טריאקי - שלוש מנות חזרו, העוף היה יבש. teriaki גם ביקשו בלי שומשום פעמיים. חסר נורי, נשארו 2 חבילות. אורחים ביקשו רול טבעוני בלי אבוקדו."
+  },
+  "expected": {
+    "shift_id": "PH-SHIFT-10",
+    "date": "2026-12-12",
+    "shift": "lunch",
+    "shift_status": "Parsed",
+    "shift_context_he": "",
+    "items": [
+      {
+        "type": "stock_alert",
+        "catalog_item_id": "CAT-PH-03",
+        "dish_id": null,
+        "mentioned_name": "אורז",
+        "quantity": 50,
+        "unit": "kg",
+        "quantity_meaning": "requested",
+        "stock_level": "low",
+        "original_quote": "צריך להזמין 50 קילו אורז",
+        "summary_he": "אורז סושי: להזמין 50 ק״ג",
+        "confidence": 0.9,
+        "needs_review": false,
+        "review_reasons": []
+      },
+      {
+        "type": "stock_alert",
+        "catalog_item_id": "CAT-PH-05",
+        "dish_id": null,
+        "mentioned_name": "אבוקדו",
+        "quantity": 80,
+        "unit": "יחידה",
+        "quantity_meaning": "requested",
+        "stock_level": "low",
+        "original_quote": "80 אבוקדו לסופ\"ש",
+        "summary_he": "אבוקדו: להזמין 80 יחידות לסופ״ש",
+        "confidence": 0.9,
+        "needs_review": false,
+        "review_reasons": []
+      },
+      {
+        "type": "returned_dish",
+        "catalog_item_id": null,
+        "dish_id": "DISH-PH-10",
+        "mentioned_name": "העוף טריאקי",
+        "quantity": 3,
+        "unit": "מנות",
+        "quantity_meaning": "count",
+        "stock_level": null,
+        "original_quote": "העוף טריאקי - שלוש מנות חזרו, העוף היה יבש",
+        "summary_he": "עוף טריאקי: 3 מנות חזרו, העוף יבש",
+        "confidence": 0.95,
+        "needs_review": false,
+        "review_reasons": []
+      },
+      {
+        "type": "change_request",
+        "catalog_item_id": null,
+        "dish_id": "DISH-PH-10",
+        "mentioned_name": "teriaki",
+        "quantity": 2,
+        "unit": "פעמים",
+        "quantity_meaning": "count",
+        "stock_level": null,
+        "original_quote": "teriaki גם ביקשו בלי שומשום פעמיים",
+        "summary_he": "עוף טריאקי בלי שומשום: 2 פעמים",
+        "confidence": 0.85,
+        "needs_review": false,
+        "review_reasons": []
+      },
+      {
+        "type": "stock_alert",
+        "catalog_item_id": "CAT-PH-04",
+        "dish_id": null,
+        "mentioned_name": "נורי",
+        "quantity": 2,
+        "unit": "חבילה",
+        "quantity_meaning": "remaining",
+        "stock_level": "low",
+        "original_quote": "חסר נורי, נשארו 2 חבילות",
+        "summary_he": "נורי: נשארו 2 חבילות",
+        "confidence": 0.95,
+        "needs_review": false,
+        "review_reasons": []
+      },
+      {
+        "type": "change_request",
+        "catalog_item_id": null,
+        "dish_id": "DISH-PH-12",
+        "mentioned_name": "רול טבעוני",
+        "quantity": null,
+        "unit": null,
+        "quantity_meaning": null,
+        "stock_level": null,
+        "original_quote": "אורחים ביקשו רול טבעוני בלי אבוקדו",
+        "summary_he": "רול טבעוני בלי אבוקדו",
+        "confidence": 0.95,
+        "needs_review": false,
+        "review_reasons": []
+      }
+    ]
+  }
+}

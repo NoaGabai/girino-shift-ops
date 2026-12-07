@@ -1,0 +1,7 @@
+﻿supplier_id,supplier_name,min_order_ils,delivery_days,order_cutoff,email,phone
+S01,ספק דגים (גנרי),800,"א,ג,ה",14:00 יום לפני,orders@fish-supplier.example,050-0000001
+S02,ספק ירקות (גנרי),300,א-ה,18:00 יום לפני,orders@produce-supplier.example,050-0000002
+S03,ספק מוצרים אסייתיים ויבשים (גנרי),600,"ב,ה",12:00 יום לפני,orders@asian-dry.example,050-0000003
+S04,"ספק בשר, עוף וביצים (גנרי)",500,"ב,ד",14:00 יום לפני,orders@meat-supplier.example,050-0000004
+S05,ספק משקאות (גנרי),400,ג,12:00 יום לפני,orders@drinks-supplier.example,050-0000005
+S06,ספק אריזות (גנרי),250,א,12:00 יום לפני,orders@packaging.example,050-0000006

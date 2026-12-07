@@ -1,0 +1,96 @@
+{
+  "id": "F02",
+  "description": "Typos (סלמן, טונא), double punctuation, a quality-driven return with a count.",
+  "placeholder_data": true,
+  "input": {
+    "shift_id": "PH-SHIFT-02",
+    "date": "2026-12-08",
+    "shift": "lunch",
+    "manager": "מנהל/ת משמרת (PLACEHOLDER)",
+    "summary_text": "צהריים שקט יחסית. נגמר הנורי אין לנו בכלל לערב!! סלמן נשאר מעט. מישהו התלונן שהמיסו היה קר והחלפנו לו. אורז סושי מספיק רק עד מחר בצהריים. ספייסי טונא - 2 מנות חזרו כי האורז היה מתפרק"
+  },
+  "expected": {
+    "shift_id": "PH-SHIFT-02",
+    "date": "2026-12-08",
+    "shift": "lunch",
+    "shift_status": "Parsed",
+    "shift_context_he": "משמרת צהריים שקטה.",
+    "items": [
+      {
+        "type": "stock_alert",
+        "catalog_item_id": "CAT-PH-04",
+        "dish_id": null,
+        "mentioned_name": "נורי",
+        "quantity": null,
+        "unit": null,
+        "quantity_meaning": null,
+        "stock_level": "out",
+        "original_quote": "נגמר הנורי אין לנו בכלל לערב",
+        "summary_he": "נורי: נגמר, אין לערב",
+        "confidence": 0.95,
+        "needs_review": false,
+        "review_reasons": []
+      },
+      {
+        "type": "stock_alert",
+        "catalog_item_id": "CAT-PH-01",
+        "dish_id": null,
+        "mentioned_name": "סלמן",
+        "quantity": null,
+        "unit": null,
+        "quantity_meaning": null,
+        "stock_level": "low",
+        "original_quote": "סלמן נשאר מעט",
+        "summary_he": "סלמון: נשאר מעט",
+        "confidence": 0.85,
+        "needs_review": false,
+        "review_reasons": []
+      },
+      {
+        "type": "returned_dish",
+        "catalog_item_id": null,
+        "dish_id": "DISH-PH-08",
+        "mentioned_name": "מיסו",
+        "quantity": null,
+        "unit": null,
+        "quantity_meaning": null,
+        "stock_level": null,
+        "original_quote": "מישהו התלונן שהמיסו היה קר והחלפנו לו",
+        "summary_he": "מרק מיסו הוחלף: הוגש קר",
+        "confidence": 0.85,
+        "needs_review": false,
+        "review_reasons": []
+      },
+      {
+        "type": "stock_alert",
+        "catalog_item_id": "CAT-PH-03",
+        "dish_id": null,
+        "mentioned_name": "אורז סושי",
+        "quantity": null,
+        "unit": null,
+        "quantity_meaning": null,
+        "stock_level": "low",
+        "original_quote": "אורז סושי מספיק רק עד מחר בצהריים",
+        "summary_he": "אורז סושי: מספיק רק עד מחר בצהריים",
+        "confidence": 0.9,
+        "needs_review": false,
+        "review_reasons": []
+      },
+      {
+        "type": "returned_dish",
+        "catalog_item_id": null,
+        "dish_id": "DISH-PH-03",
+        "mentioned_name": "ספייסי טונא",
+        "quantity": 2,
+        "unit": "מנות",
+        "quantity_meaning": "count",
+        "stock_level": null,
+        "original_quote": "ספייסי טונא - 2 מנות חזרו כי האורז היה מתפרק",
+        "summary_he": "ספייסי טונה רול: 2 מנות חזרו, האורז התפרק",
+        "confidence": 0.85,
+        "needs_review": false,
+        "review_reasons": []
+      }
+    ]
+  }
+}

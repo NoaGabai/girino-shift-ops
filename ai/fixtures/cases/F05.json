@@ -1,0 +1,85 @@
+{
+  "id": "F05",
+  "description": "Dishes not on the menu (ramen, poke). Edamame as a raw material in a stock alert, not the dish.",
+  "placeholder_data": true,
+  "input": {
+    "shift_id": "PH-SHIFT-05",
+    "date": "2026-12-10",
+    "shift": "lunch",
+    "manager": "מנהל/ת משמרת (PLACEHOLDER)",
+    "summary_text": "lunch shift. ביקשו ראמן שוב, כבר פעם שלישית השבוע. מישהו הזמין פוקי בול ואמרנו שאין. edamame נגמר (הקפוא). גיוזה - שולחן 3 אמרו שהיו שרופים מלמטה והחזירו."
+  },
+  "expected": {
+    "shift_id": "PH-SHIFT-05",
+    "date": "2026-12-10",
+    "shift": "lunch",
+    "shift_status": "Needs review",
+    "shift_context_he": "",
+    "items": [
+      {
+        "type": "change_request",
+        "catalog_item_id": null,
+        "dish_id": null,
+        "mentioned_name": "ראמן",
+        "quantity": null,
+        "unit": null,
+        "quantity_meaning": null,
+        "stock_level": null,
+        "original_quote": "ביקשו ראמן שוב, כבר פעם שלישית השבוע",
+        "summary_he": "לקוחות ביקשו ראמן (לא בתפריט), פעם שלישית השבוע",
+        "confidence": 0.9,
+        "needs_review": true,
+        "review_reasons": [
+          "unmatched_dish"
+        ]
+      },
+      {
+        "type": "change_request",
+        "catalog_item_id": null,
+        "dish_id": null,
+        "mentioned_name": "פוקי בול",
+        "quantity": null,
+        "unit": null,
+        "quantity_meaning": null,
+        "stock_level": null,
+        "original_quote": "מישהו הזמין פוקי בול ואמרנו שאין",
+        "summary_he": "לקוח ביקש פוקי בול (לא בתפריט)",
+        "confidence": 0.9,
+        "needs_review": true,
+        "review_reasons": [
+          "unmatched_dish"
+        ]
+      },
+      {
+        "type": "stock_alert",
+        "catalog_item_id": "CAT-PH-10",
+        "dish_id": null,
+        "mentioned_name": "edamame",
+        "quantity": null,
+        "unit": null,
+        "quantity_meaning": null,
+        "stock_level": "out",
+        "original_quote": "edamame נגמר (הקפוא)",
+        "summary_he": "אדממה קפוא: נגמר",
+        "confidence": 0.9,
+        "needs_review": false,
+        "review_reasons": []
+      },
+      {
+        "type": "returned_dish",
+        "catalog_item_id": null,
+        "dish_id": "DISH-PH-09",
+        "mentioned_name": "גיוזה",
+        "quantity": null,
+        "unit": null,
+        "quantity_meaning": null,
+        "stock_level": null,
+        "original_quote": "גיוזה - שולחן 3 אמרו שהיו שרופים מלמטה והחזירו",
+        "summary_he": "גיוזה הוחזרה (שולחן 3): שרופה מלמטה",
+        "confidence": 0.95,
+        "needs_review": false,
+        "review_reasons": []
+      }
+    ]
+  }
+}

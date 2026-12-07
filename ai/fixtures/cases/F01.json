@@ -1,0 +1,96 @@
+{
+  "id": "F01",
+  "description": "Clean baseline: stock low/out, a return, a repeated change request, a compliment.",
+  "placeholder_data": true,
+  "input": {
+    "shift_id": "PH-SHIFT-01",
+    "date": "2026-12-08",
+    "shift": "dinner",
+    "manager": "מנהל/ת משמרת (PLACEHOLDER)",
+    "summary_text": "משמרת ערב עברה טוב, מלא אנשים. הסלמון כמעט נגמר, נשאר בערך 3 קילו. האבוקדו נגמר לגמרי באמצע הערב. שולחן 8 החזירו את הספייסי טונה, אמרו שחריף מדי. שני שולחנות ביקשו את הדרגון בלי רוטב. מחמאות על הגיוזה."
+  },
+  "expected": {
+    "shift_id": "PH-SHIFT-01",
+    "date": "2026-12-08",
+    "shift": "dinner",
+    "shift_status": "Parsed",
+    "shift_context_he": "משמרת עמוסה, עברה טוב.",
+    "items": [
+      {
+        "type": "stock_alert",
+        "catalog_item_id": "CAT-PH-01",
+        "dish_id": null,
+        "mentioned_name": "סלמון",
+        "quantity": 3,
+        "unit": "kg",
+        "quantity_meaning": "remaining",
+        "stock_level": "low",
+        "original_quote": "הסלמון כמעט נגמר, נשאר בערך 3 קילו",
+        "summary_he": "סלמון: נשארו כ־3 ק״ג",
+        "confidence": 0.95,
+        "needs_review": false,
+        "review_reasons": []
+      },
+      {
+        "type": "stock_alert",
+        "catalog_item_id": "CAT-PH-05",
+        "dish_id": null,
+        "mentioned_name": "אבוקדו",
+        "quantity": null,
+        "unit": null,
+        "quantity_meaning": null,
+        "stock_level": "out",
+        "original_quote": "האבוקדו נגמר לגמרי באמצע הערב",
+        "summary_he": "אבוקדו: נגמר באמצע הערב",
+        "confidence": 0.95,
+        "needs_review": false,
+        "review_reasons": []
+      },
+      {
+        "type": "returned_dish",
+        "catalog_item_id": null,
+        "dish_id": "DISH-PH-03",
+        "mentioned_name": "ספייסי טונה",
+        "quantity": null,
+        "unit": null,
+        "quantity_meaning": null,
+        "stock_level": null,
+        "original_quote": "שולחן 8 החזירו את הספייסי טונה, אמרו שחריף מדי",
+        "summary_he": "ספייסי טונה רול הוחזר (שולחן 8): חריף מדי",
+        "confidence": 0.95,
+        "needs_review": false,
+        "review_reasons": []
+      },
+      {
+        "type": "change_request",
+        "catalog_item_id": null,
+        "dish_id": "DISH-PH-04",
+        "mentioned_name": "דרגון",
+        "quantity": 2,
+        "unit": "שולחנות",
+        "quantity_meaning": "count",
+        "stock_level": null,
+        "original_quote": "שני שולחנות ביקשו את הדרגון בלי רוטב",
+        "summary_he": "דרגון רול בלי רוטב: ביקשו 2 שולחנות",
+        "confidence": 0.9,
+        "needs_review": false,
+        "review_reasons": []
+      },
+      {
+        "type": "compliment",
+        "catalog_item_id": null,
+        "dish_id": "DISH-PH-09",
+        "mentioned_name": "גיוזה",
+        "quantity": null,
+        "unit": null,
+        "quantity_meaning": null,
+        "stock_level": null,
+        "original_quote": "מחמאות על הגיוזה",
+        "summary_he": "מחמאות על הגיוזה",
+        "confidence": 0.95,
+        "needs_review": false,
+        "review_reasons": []
+      }
+    ]
+  }
+}
