@@ -20,17 +20,23 @@ export default function LoginPage() {
     setBusy(true);
     setError("");
     setNotice("");
-    const supabase = createClient();
+    let supabase;
+    try {
+      supabase = createClient();
+    } catch (err) {
+      setBusy(false);
+      return setError(`האפליקציה לא מחוברת למסד הנתונים. (${err instanceof Error ? err.message : String(err)})`);
+    }
     const credentials = { email: email.trim(), password };
     if (firstTime) {
       const { data, error } = await supabase.auth.signUp(credentials);
       setBusy(false);
-      if (error) return setError(error.message.includes("already") ? "כבר יש חשבון למייל הזה. היכנסו עם הסיסמה." : "לא הצלחנו ליצור חשבון. סיסמה צריכה לפחות 6 תווים.");
+      if (error) return setError(error.message.includes("already") ? "כבר יש חשבון למייל הזה. היכנסו עם הסיסמה." : `לא הצלחנו ליצור חשבון. (${error.message})`);
       if (!data.session) return setNotice("החשבון נוצר. אם נשלח אליכם מייל אישור, אשרו אותו ואז היכנסו.");
     } else {
       const { error } = await supabase.auth.signInWithPassword(credentials);
       setBusy(false);
-      if (error) return setError("המייל או הסיסמה לא נכונים.");
+      if (error) return setError(error.message.includes("Invalid login") ? "המייל או הסיסמה לא נכונים." : `לא הצלחנו להיכנס. (${error.message})`);
     }
     router.replace("/");
     router.refresh();
@@ -59,6 +65,9 @@ export default function LoginPage() {
       </button>
       {error && <p className="rounded-xl bg-red-50 p-3 text-red-800">{error}</p>}
       {notice && <p className="rounded-xl bg-amber-50 p-3 text-amber-900">{notice}</p>}
+      <p dir="ltr" className="pt-6 text-center text-xs text-stone-400">
+        db: {process.env.NEXT_PUBLIC_SUPABASE_URL ? new URL(process.env.NEXT_PUBLIC_SUPABASE_URL).host : "not set"}
+      </p>
     </div>
   );
 }
