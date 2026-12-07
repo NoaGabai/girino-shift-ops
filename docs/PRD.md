@@ -89,12 +89,14 @@ Diagram and plain-language explanation: [Shift Ops — recommended architecture]
 | Layer | What it does | Technology |
 | --- | --- | --- |
 | The app | Three screens, Hebrew right-to-left, installs as a phone icon | Next.js + React + TypeScript, PWA, Tailwind CSS |
-| AI | Transcribes voice notes, splits notes into items, writes the status and order drafts, always in a fixed JSON format | **Gemini API** (Gemini Flash, chosen by Noa on Dec 7), structured output |
+| AI agents | Three agents, each a visual flow: **Shift Agent** (voice/text note → items), **Sales Agent** (POS rows → menu dishes, flags unknown ones), **Ops Agent** (morning status + order drafts). Each returns a fixed JSON format. The app calls them through Langflow's API | **Langflow** (on Render), model **Gemini API** (Gemini Flash), both chosen by Noa on Dec 7 |
 | Safety rules | Plain code checks, never AI | TypeScript, Zod (checks AI answers), Vitest (tests) |
 | Files | Reads the POS export | SheetJS |
 | Data | One private space per restaurant: menu, suppliers, shifts, items, sales, orders, original notes and voice files; sign-in | Supabase (PostgreSQL, Auth, Storage, row-level security) |
 | Hosting and timer | Puts the app online; runs the morning status | Vercel, Vercel Cron |
 | Code | Stored in Noa's account | GitHub; built with Claude Code |
+
+**Agents in Langflow.** Noa wants the agents visible for the demo and CV, so they are built in Langflow, a visual agent builder. Langflow runs on its own small always-on server (Render, about $7 to $25 a month; free servers sleep and are too small). Each flow is exported as JSON into the GitHub repository so it is versioned. The safety rules stay in the app's code, not in Langflow, so they never depend on the AI. If Langflow is down, the app shows the shift as Received and retries; the manager's note is never lost.
 
 **AI provider.** Gemini handles voice and text in one call, so there is no separate speech-to-text service. The model name lives in one setting. Use the **paid tier** of the Gemini API, because on the free tier Google may use the data to improve its products. Gemini Flash prices are listed to double on Jan 1, 2027; still a few cents per shift.
 
@@ -158,6 +160,7 @@ Staff write and speak in Hebrew, with dish names in English or Japanese. Prompts
 
 - [x] Platform: phone web app instead of monday.com (Noa, Dec 7).
 - [x] AI: Gemini for everything (Noa, Dec 7).
+- [x] Agents built and run in Langflow, to show agent use (Noa, Dec 7).
 - [x] Menu: real menu received (Dec 7).
 - [ ] Which POS system Girino uses, and what its export looks like (generic sample until then).
 - [ ] Real supplier list: names, items, minimums, delivery days, contacts (generic until then).
@@ -168,11 +171,11 @@ Staff write and speak in Hebrew, with dish names in English or Japanese. Prompts
 
 | Phase | When | Claude Code builds | Noa does | Check |
 | --- | --- | --- | --- | --- |
-| 0. Get ready | Before day 1 | This PRD; seed data; the app skeleton; GitHub project; app online | Approve the PRD; open accounts: GitHub, Supabase, Vercel, Google AI Studio (Gemini, paid tier) | The empty app opens on Noa's phone |
-| 1. Foundation | Day 1, morning | Database, sign-in, Setup screen, data loaded | Check the menu and lists in the app | Noa signs in and sees Girino's menu |
-| 2. Manager flow | Day 1, afternoon | Close shift, voice, AI parsing, POS reading, safety rules, 10 test cases | Record a test voice note | The note shows up as separate items |
+| 0. Get ready | Before day 1 | This PRD; seed data; the app skeleton (done); GitHub project; app online | Approve the PRD; open accounts: GitHub repository, Supabase, Vercel, Render, Google AI Studio (Gemini, paid tier) | The empty app opens on Noa's phone |
+| 1. Foundation | Day 1, morning | Database, sign-in, Setup screen, data loaded; Langflow on Render | Check the menu and lists in the app | Noa signs in and sees Girino's menu |
+| 2. Manager flow | Day 1, afternoon | Close shift; Shift Agent and Sales Agent in Langflow; POS reading; safety rules; 10 test cases | Record a test voice note | The note shows up as separate items; the agent run is visible in Langflow |
 | 3. First real shift | Day 1, evening | Fixes | The manager closes a real shift | Items look right |
-| 4. Owner flow | Day 2, morning | Morning status, order drafts, Approve → WhatsApp | Show the owner | The owner approves one real order |
+| 4. Owner flow | Day 2, morning | Ops Agent in Langflow; morning status, order drafts, Approve → WhatsApp | Show the owner | The owner approves one real order |
 | 5. Measure and demo | Day 2, afternoon/evening | Metrics table, error log | Feedback; record the video | Video under 3 minutes |
 
 **If time runs out, cut in this order:** the Setup screen (load the lists directly, add the screen after the pilot) → voice (text is enough for the demo). The loop note → status → order draft → approval is never cut.

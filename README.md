@@ -15,7 +15,7 @@ Plan and requirements: [`docs/PRD.md`](docs/PRD.md).
 
 ## Technologies
 
-Next.js + React + TypeScript (installable phone app, PWA) · Tailwind CSS · Supabase (PostgreSQL, sign-in, file storage) · Gemini API · Vercel · Zod · Vitest · SheetJS · GitHub · built with Claude Code.
+Next.js + React + TypeScript (installable phone app, PWA) · Tailwind CSS · Supabase (PostgreSQL, sign-in, file storage) · Langflow (3 AI agents, on Render) · Gemini API · Vercel · Zod · Vitest · SheetJS · GitHub · built with Claude Code.
 
 ## Run it on a computer
 
