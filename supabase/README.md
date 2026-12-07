@@ -5,7 +5,7 @@
 
 ## Setting up a new Supabase project
 
-1. Run the migration, then `seed.sql` (SQL Editor, or the Supabase connector).
+1. Run the migrations in order, then `seed.sql` (SQL Editor, or the Supabase connector).
 2. Add the owner to the staff list:
    `insert into staff (restaurant_id, email, name, role) values ('00000000-0000-4000-8000-000000000001', '<owner email>', '<name>', 'owner');`
 3. Authentication → Email Templates → **Magic Link**: add `{{ .Token }}` to the email so it contains the 6-digit code the app asks for.
