@@ -8,7 +8,7 @@
 1. Run the migrations in order, then `seed.sql` (SQL Editor, or the Supabase connector).
 2. Add the owner to the staff list:
    `insert into staff (restaurant_id, email, name, role) values ('00000000-0000-4000-8000-000000000001', '<owner email>', '<name>', 'owner');`
-3. Authentication → Email Templates → **Magic Link**: add `{{ .Token }}` to the email so it contains the 6-digit code the app asks for.
+3. Authentication → Sign In / Providers → Email: turn **off** "Confirm email" (sign-in is email + password; no emails are sent, so no custom SMTP is needed). Access still requires a staff row.
 4. Authentication → URL Configuration: set Site URL to the Vercel address.
 5. In Vercel → Settings → Environment Variables, add `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_ANON_KEY` (Supabase → Project Settings → API), then redeploy.
 
