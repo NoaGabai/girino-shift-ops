@@ -1,0 +1,41 @@
+{
+  "id": "F09",
+  "description": "English-heavy, fridge incident, gluten-free soy is not soy sauce, 'x2'",
+  "input": {
+    "date": "2026-12-08",
+    "shift": "dinner",
+    "summary_text": "Dinner. Fridge 2 temp was 9 degrees at 22:00, called the technician. 3 שולחנות ביקשו סויה ללא גלוטן - אין לנו, צריך להזמין. Pad thai without peanuts x2. נגמר הג'ינג'ר."
+  },
+  "expected": [
+    {
+      "type": "incident",
+      "catalog_code": null,
+      "dish_code": null,
+      "quantity": null,
+      "review_reasons": []
+    },
+    {
+      "type": "stock_alert",
+      "catalog_code": null,
+      "dish_code": null,
+      "quantity": 3,
+      "review_reasons": [
+        "unknown_item"
+      ]
+    },
+    {
+      "type": "change_request",
+      "catalog_code": null,
+      "dish_code": "D027",
+      "quantity": 2,
+      "review_reasons": []
+    },
+    {
+      "type": "stock_alert",
+      "catalog_code": "C015",
+      "dish_code": null,
+      "quantity": null,
+      "review_reasons": []
+    }
+  ]
+}

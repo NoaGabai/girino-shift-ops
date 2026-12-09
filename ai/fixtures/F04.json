@@ -1,0 +1,50 @@
+{
+  "id": "F04",
+  "description": "Unknown items: yuzu, sesame oil. Event context kept out of items",
+  "input": {
+    "date": "2026-12-08",
+    "shift": "dinner",
+    "summary_text": "ערב עמוס, אירוע של 30 איש בחדר האחורי. נגמר לנו היוזו, צריך להזמין. גם שמן שומשום כמעט נגמר. העוף נשאר 1 קילו. האירוע אהבו מאוד את הקנטאקי צ'יקן ואת הפרפל תאי, המארגן אמר שיחזור."
+  },
+  "expected": [
+    {
+      "type": "stock_alert",
+      "catalog_code": null,
+      "dish_code": null,
+      "quantity": null,
+      "review_reasons": [
+        "unknown_item"
+      ]
+    },
+    {
+      "type": "stock_alert",
+      "catalog_code": null,
+      "dish_code": null,
+      "quantity": null,
+      "review_reasons": [
+        "unknown_item"
+      ]
+    },
+    {
+      "type": "stock_alert",
+      "catalog_code": "C030",
+      "dish_code": null,
+      "quantity": 1,
+      "review_reasons": []
+    },
+    {
+      "type": "compliment",
+      "catalog_code": null,
+      "dish_code": "D013",
+      "quantity": null,
+      "review_reasons": []
+    },
+    {
+      "type": "compliment",
+      "catalog_code": null,
+      "dish_code": "D029",
+      "quantity": null,
+      "review_reasons": []
+    }
+  ]
+}

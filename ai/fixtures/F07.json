@@ -1,0 +1,18 @@
+{
+  "id": "F07",
+  "description": "Quiet shift: only a compliment, no invented stock alerts",
+  "input": {
+    "date": "2026-12-08",
+    "shift": "lunch",
+    "summary_text": "צהריים שקטים, הכל תקין, אין חוסרים. זוג אמר שהמרק מיסו מעולה."
+  },
+  "expected": [
+    {
+      "type": "compliment",
+      "catalog_code": null,
+      "dish_code": "D005",
+      "quantity": null,
+      "review_reasons": []
+    }
+  ]
+}

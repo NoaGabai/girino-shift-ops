@@ -1,0 +1,39 @@
+{
+  "id": "F06",
+  "description": "Voice transcript, no punctuation, 'salmon is fine' ignored, safety incident",
+  "input": {
+    "date": "2026-12-08",
+    "shift": "dinner",
+    "summary_text": "אוקיי אז סיכום משמרת ערב היה בסדר גמור אה הסלמון בסדר יש מספיק הטונה נגמרה באמצע אז הורדנו את המגורו ספייסי מהתפריט מתשע וחצי אה מה עוד ה kewpie נשאר ליטר אחד ושולחן שש אמרו שהבאן פרייד צ'יקן הכי טוב שהם אכלו בארץ ובחורה אחת החליקה ליד השירותים כי היה רטוב לא נפגעה אבל צריך לשים שלט"
+  },
+  "expected": [
+    {
+      "type": "stock_alert",
+      "catalog_code": "C002",
+      "dish_code": null,
+      "quantity": null,
+      "review_reasons": []
+    },
+    {
+      "type": "stock_alert",
+      "catalog_code": "C028",
+      "dish_code": null,
+      "quantity": 1,
+      "review_reasons": []
+    },
+    {
+      "type": "compliment",
+      "catalog_code": null,
+      "dish_code": "D016",
+      "quantity": null,
+      "review_reasons": []
+    },
+    {
+      "type": "incident",
+      "catalog_code": null,
+      "dish_code": null,
+      "quantity": null,
+      "review_reasons": []
+    }
+  ]
+}

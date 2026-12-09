@@ -1,0 +1,41 @@
+{
+  "id": "F08",
+  "description": "Ambiguity: פילדלפיה = cheese, vague complaint, 'חצי ארגז'",
+  "input": {
+    "date": "2026-12-08",
+    "shift": "dinner",
+    "summary_text": "ערב. הפילדלפיה נגמרה (הגבינה, לא הרול). שולחן 5 החזירו את הסי בס בטמפורה כי היה רך. מישהו אמר שהדג היה עם טעם מוזר, לא בטוחה איזה מנה. צריך עוד מלפפונים, נשאר חצי ארגז."
+  },
+  "expected": [
+    {
+      "type": "stock_alert",
+      "catalog_code": "C027",
+      "dish_code": null,
+      "quantity": null,
+      "review_reasons": []
+    },
+    {
+      "type": "returned_dish",
+      "catalog_code": null,
+      "dish_code": "D048",
+      "quantity": null,
+      "review_reasons": []
+    },
+    {
+      "type": "other",
+      "catalog_code": null,
+      "dish_code": null,
+      "quantity": null,
+      "review_reasons": [
+        "low_confidence"
+      ]
+    },
+    {
+      "type": "stock_alert",
+      "catalog_code": "C007",
+      "dish_code": null,
+      "quantity": 0.5,
+      "review_reasons": []
+    }
+  ]
+}

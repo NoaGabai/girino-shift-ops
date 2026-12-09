@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Suspense } from "react";
 import { NotConnected } from "@/components/NotConnected";
+import { ImportSales } from "@/components/ImportSales";
 import { getMe } from "@/lib/me";
 import { supabaseConfigured } from "@/lib/supabase/env";
 import { createClient } from "@/lib/supabase/server";
@@ -44,6 +45,7 @@ async function SetupContent() {
         <Stat n={catalog.count ?? 0} label="חומרי גלם" />
       </div>
       <p className="text-sm text-stone-500">העלאת רשימות חדשות ובחירת עמודות הקופה יגיעו בקרוב. כרגע מוצגות הרשימות שנטענו.</p>
+      {me.role === "owner" && <ImportSales />}
 
       <section className="space-y-2">
         <h2 className="text-xl font-bold">ספקים</h2>

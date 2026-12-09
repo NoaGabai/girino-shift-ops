@@ -1,0 +1,34 @@
+{
+  "id": "F05",
+  "description": "Dish not on the menu (ramen); edamame as raw material, not dish",
+  "input": {
+    "date": "2026-12-08",
+    "shift": "lunch",
+    "summary_text": "lunch shift. ביקשו ראמן שוב, כבר פעם שלישית השבוע. edamame נגמר (הקפוא). גיוזה - שולחן 3 אמרו שהיו שרופים מלמטה והחזירו."
+  },
+  "expected": [
+    {
+      "type": "change_request",
+      "catalog_code": null,
+      "dish_code": null,
+      "quantity": null,
+      "review_reasons": [
+        "unmatched_dish"
+      ]
+    },
+    {
+      "type": "stock_alert",
+      "catalog_code": "C025",
+      "dish_code": null,
+      "quantity": null,
+      "review_reasons": []
+    },
+    {
+      "type": "returned_dish",
+      "catalog_code": null,
+      "dish_code": "D006",
+      "quantity": null,
+      "review_reasons": []
+    }
+  ]
+}

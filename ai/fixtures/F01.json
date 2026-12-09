@@ -1,0 +1,46 @@
+{
+  "id": "F01",
+  "description": "Clean baseline: low/out stock, a return, a change request with a count, a compliment",
+  "input": {
+    "date": "2026-12-08",
+    "shift": "dinner",
+    "summary_text": "משמרת ערב עברה טוב, מלא אנשים. הסלמון כמעט נגמר, נשאר בערך 3 קילו. האבוקדו נגמר לגמרי באמצע הערב. שולחן 8 החזירו את המגורו ספייסי, אמרו שחריף מדי. שני שולחנות ביקשו את הקרייזי רול בלי רוטב. מחמאות על הגיוזה."
+  },
+  "expected": [
+    {
+      "type": "stock_alert",
+      "catalog_code": "C001",
+      "dish_code": null,
+      "quantity": 3,
+      "review_reasons": []
+    },
+    {
+      "type": "stock_alert",
+      "catalog_code": "C006",
+      "dish_code": null,
+      "quantity": null,
+      "review_reasons": []
+    },
+    {
+      "type": "returned_dish",
+      "catalog_code": null,
+      "dish_code": "D035",
+      "quantity": null,
+      "review_reasons": []
+    },
+    {
+      "type": "change_request",
+      "catalog_code": null,
+      "dish_code": "D036",
+      "quantity": 2,
+      "review_reasons": []
+    },
+    {
+      "type": "compliment",
+      "catalog_code": null,
+      "dish_code": "D006",
+      "quantity": null,
+      "review_reasons": []
+    }
+  ]
+}

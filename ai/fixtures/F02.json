@@ -1,0 +1,46 @@
+{
+  "id": "F02",
+  "description": "Typos (סלמן, טונא), '!!', a return with a count",
+  "input": {
+    "date": "2026-12-08",
+    "shift": "lunch",
+    "summary_text": "צהריים שקט יחסית. נגמר הנורי אין לנו בכלל לערב!! סלמן נשאר מעט. מישהו התלונן שהמיסו היה קר והחלפנו לו. אורז סושי מספיק רק עד מחר בצהריים. מגורו ספייסי - 2 מנות חזרו כי האורז היה מתפרק"
+  },
+  "expected": [
+    {
+      "type": "stock_alert",
+      "catalog_code": "C013",
+      "dish_code": null,
+      "quantity": null,
+      "review_reasons": []
+    },
+    {
+      "type": "stock_alert",
+      "catalog_code": "C001",
+      "dish_code": null,
+      "quantity": null,
+      "review_reasons": []
+    },
+    {
+      "type": "returned_dish",
+      "catalog_code": null,
+      "dish_code": "D005",
+      "quantity": null,
+      "review_reasons": []
+    },
+    {
+      "type": "stock_alert",
+      "catalog_code": "C012",
+      "dish_code": null,
+      "quantity": null,
+      "review_reasons": []
+    },
+    {
+      "type": "returned_dish",
+      "catalog_code": null,
+      "dish_code": "D035",
+      "quantity": 2,
+      "review_reasons": []
+    }
+  ]
+}
