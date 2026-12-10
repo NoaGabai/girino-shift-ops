@@ -1,6 +1,6 @@
 {
   "id": "F03",
-  "description": "10x quantity: 200 kg salmon vs usual 20",
+  "description": "10x quantity: 200 kg salmon vs usual 20. 'סאקה פילדלפיה' fits two dishes (נא / אפוי), so the agent must not guess",
   "input": {
     "date": "2026-12-08",
     "shift": "dinner",
@@ -33,9 +33,11 @@
     {
       "type": "change_request",
       "catalog_code": null,
-      "dish_code": "D038",
+      "dish_code": null,
       "quantity": null,
-      "review_reasons": []
+      "review_reasons": [
+        "low_confidence"
+      ]
     }
   ]
 }
